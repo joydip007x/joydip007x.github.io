@@ -90,6 +90,19 @@ a.pill:hover { transform: translateY(-1px); color: var(--ink); }
 .pill.solid { background: var(--ink); color: var(--bg); border-color: transparent; }
 .pill.solid:hover { color: var(--bg); }
 .pill.status { color: var(--ink-2); }
+/* v3: the four hero pills are equal glass pills (no black "Email me"); each edge carries a faint, slow arc of accent,
+   staggered so they never move together */
+.hero .pill { position: relative; isolation: isolate; color: var(--ink); background: rgba(255,255,255,.42); border-color: rgba(28,28,26,.09);
+  -webkit-backdrop-filter: blur(10px) saturate(1.4); backdrop-filter: blur(10px) saturate(1.4);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.85), 0 6px 18px -12px rgba(28,28,26,.35); transition: transform .2s cubic-bezier(.2,.8,.2,1), border-color .2s; }
+[data-theme="dark"] .hero .pill { background: rgba(255,255,255,.05); border-color: rgba(255,255,255,.10); box-shadow: inset 0 1px 0 rgba(255,255,255,.07), 0 6px 18px -12px rgba(0,0,0,.6); }
+.hero .pill::before { content: ""; position: absolute; inset: -1px; border-radius: inherit; padding: 1.2px; pointer-events: none;
+  background: conic-gradient(from var(--a), transparent 0deg, transparent 240deg, color-mix(in oklab, var(--accent) 75%, transparent) 300deg, transparent 355deg);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask-composite: exclude;
+  animation: ring 9s linear infinite; }
+.hero .pill:nth-child(2)::before { animation-delay: -2.2s; } .hero .pill:nth-child(3)::before { animation-delay: -4.5s; } .hero .pill:nth-child(4)::before { animation-delay: -6.7s; }
+.hero a.pill:hover { color: var(--ink); border-color: color-mix(in oklab, var(--accent) 40%, transparent); }
+.hero .pill.status { color: var(--ink-2); }
 .dot { width: 9px; height: 9px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 4px color-mix(in oklab, var(--accent) 22%, transparent); animation: beat 2.4s ease-in-out infinite; }
 @keyframes beat { 50% { box-shadow: 0 0 0 7px color-mix(in oklab, var(--accent) 8%, transparent); } }
 
