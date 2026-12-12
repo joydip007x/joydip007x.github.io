@@ -224,6 +224,7 @@ a.pill:hover { transform: translateY(-1px); color: var(--ink); }
 
 .cites { font-size: 13.5px !important; color: var(--ink-2) !important; }
 .cites b { color: var(--ink); font-weight: 700; }
+.cites.loading b::after { content: ""; display: inline-block; width: 6px; height: 6px; margin-left: 6px; border-radius: 50%; background: var(--accent); vertical-align: 2px; animation: beat 1s infinite; }
 
 /* competitive programming: Codolio-style card, counts top to bottom */
 .c-cp { background: linear-gradient(160deg, #e2582a, #b83f18); border-color: transparent; color: #fff; gap: 12px; }

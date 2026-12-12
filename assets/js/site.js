@@ -61,4 +61,19 @@
     var co = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { run(e.target); co.unobserve(e.target); } }); }, { threshold: 0.7 });
     nums.forEach(function (n) { co.observe(n); });
   }
+
+  // live citation count (OpenAlex) on every page load; static fallback stays if offline
+  var box = document.querySelector("[data-cites]");
+  if (box && window.fetch && window.JD_DOI) {
+    box.classList.add("loading");
+    fetch("https://api.openalex.org/works/doi:" + window.JD_DOI, { cache: "no-store" })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (d) {
+        box.classList.remove("loading");
+        if (!d || typeof d.cited_by_count !== "number") return;
+        box.querySelector("[data-cites-n]").textContent = "Cited by " + d.cited_by_count;
+        box.querySelector("[data-cites-src]").textContent = "(OpenAlex, live)";
+      })
+      .catch(function () { box.classList.remove("loading"); });
+  }
 })();
