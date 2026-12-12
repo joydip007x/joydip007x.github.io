@@ -311,6 +311,11 @@ a.glass-stat:focus-visible { outline: 2px solid var(--accent); outline-offset: 3
 .job li { margin: 6px 0; } .job p { color: var(--ink-2); margin: 10px 0 0 42px; }
 .job p.meta { margin-top: 6px; }
 .plain { list-style: none; padding: 0; margin: 10px 0 0; display: grid; gap: 10px; color: var(--ink-2); }
+/* Languages (2026-12-12, Joydip): two lines under "English": the test with its overall score, then the four bands */
+.lang-test, .lang-bands { display: block; font-size: 14px; }
+.lang-test { margin-top: 4px; color: var(--ink-2); }
+.lang-test b { color: var(--ink); font-weight: 600; }
+.lang-bands { margin-top: 2px; color: var(--ink-3); font-size: 13.5px; }
 .earlier { border-top: 1px solid var(--line); padding: 16px 0; }
 .earlier summary { cursor: pointer; font-weight: 600; font-size: 17px; list-style: none; display: flex; align-items: center; gap: 12px; }
 .earlier summary::-webkit-details-marker { display: none; }
