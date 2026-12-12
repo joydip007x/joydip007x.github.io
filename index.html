@@ -1,231 +1,415 @@
-<!DOCTYPE HTML>
-<!--
-	Editorial by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
--->
-<html>
-	<head>
-		<title>Joydip Das</title>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<link rel="stylesheet" href="assets/css/main.css" />
-		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-		<script src="https://kit.fontawesome.com/9b010b896d.js" crossorigin="anonymous"></script>
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Joydip Das — Software Engineer (backend and data)</title>
+<meta name="description" content="Joydip Das: software engineer with 2 years of production experience in backend systems and data pipelines, finishing a Master of Computer Science at UNB (Summer 2027). Open to Software Engineer and Data Engineer roles across Canada.">
+<meta name="author" content="Joydip Das">
+<link rel="canonical" href="https://joydip007x.github.io/">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Joydip Das — Software Engineer (backend and data)">
+<meta property="og:description" content="Joydip Das: software engineer with 2 years of production experience in backend systems and data pipelines, finishing a Master of Computer Science at UNB (Summer 2027). Open to Software Engineer and Data Engineer roles across Canada.">
+<meta property="og:url" content="https://joydip007x.github.io/">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231d2a3a'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dominant-baseline='middle' font-family='Georgia,serif' font-size='34' fill='%23ffffff'%3EJD%3C/text%3E%3C/svg%3E">
+<script type="application/ld+json">{
+ "@context": "https://schema.org",
+ "@type": "Person",
+ "name": "Joydip Das",
+ "jobTitle": "Software Engineer, backend and data engineering",
+ "email": "mailto:joydip007x@gmail.com",
+ "url": "https://joydip007x.github.io/",
+ "address": {
+  "@type": "PostalAddress",
+  "addressLocality": "Fredericton",
+  "addressRegion": "NB",
+  "addressCountry": "CA"
+ },
+ "alumniOf": [
+  {
+   "@type": "CollegeOrUniversity",
+   "name": "University of New Brunswick"
+  },
+  {
+   "@type": "CollegeOrUniversity",
+   "name": "Shahjalal University of Science and Technology"
+  }
+ ],
+ "knowsAbout": [
+  "Python",
+  "Java",
+  "TypeScript",
+  "JavaScript",
+  "SQL",
+  "Apache Spark",
+  "Apache Iceberg",
+  "Apache Sedona",
+  "GeoPandas",
+  "RocksDB",
+  "Node.js",
+  "NestJS",
+  "React",
+  "REST APIs",
+  "MongoDB",
+  "OpenAI API",
+  "ETL",
+  "Data pipelines"
+ ],
+ "sameAs": [
+  "https://www.linkedin.com/in/joydip007x/",
+  "https://github.com/joydip007x",
+  "https://orcid.org/0009-0009-6920-5796",
+  "https://scholar.google.com/citations?user=ypa6U5cAAAAJ&hl=en",
+  "https://codolio.com/profile/joydip007x"
+ ]
+}</script>
+<script>
+/* Light is the default on first visit; the toggle remembers a choice. ?theme=dark|light overrides (for sharing and screenshots). */
+(function () {
+  var t = null;
+  try { t = localStorage.getItem("theme"); } catch (e) {}
+  var q = /[?&]theme=(dark|light)/.exec(location.search);
+  if (q) t = q[1];
+  document.documentElement.setAttribute("data-theme", t === "dark" ? "dark" : "light");
+})();
+</script><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="chev" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4834f"/><stop offset="1" stop-color="#b23c16"/></linearGradient></defs></svg>
 
-		<!-- Inline: show-more toggle for banner long text -->
-		<style>
-			.more-btn {
-				display: inline-flex;
-				align-items: center;
-				justify-content: center;
-				width: 44px;
-				height: 36px;
-				border-radius: 6px;
-				border: 1px solid rgba(0,0,0,0.08);
-				background: rgba(245,106,106,0.08);
-				color: #f56a6a;
-				cursor: pointer;
-				margin-top: 0.75em;
-			}
-			#moreContent { display: none; }
-		</style>
-		<script>
-			document.addEventListener('DOMContentLoaded', function () {
-				var btn = document.getElementById('moreToggleBtn');
-				if (!btn) return;
-				btn.addEventListener('click', function () {
-					var more = document.getElementById('moreContent');
-					var expanded = btn.getAttribute('aria-expanded') === 'true';
-					if (more) {
-						more.style.display = expanded ? 'none' : 'block';
-						btn.setAttribute('aria-expanded', (!expanded).toString());
-						// Swap icon (down/up)
-						btn.querySelector('i').className = !expanded ? 'fa fa-chevron-up' : 'fa fa-chevron-down';
-						// optional: smooth scroll into view when expanding
-						if (!expanded) {
-							setTimeout(function () { more.scrollIntoView({ behavior: 'smooth', block: 'start' }); }, 120);
-						}
-					}
-				});
-			});
-		</script>
-	</head>
-	<body class="is-preload">
+<nav class="float-nav" data-float aria-label="Sections">
+  <a href="#top" class="fn-top"><svg class="icon up" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg> Top</a>
+  <a href="#work" data-nav="work">Highlights</a>
+  <a href="#experience" data-nav="experience">Experience</a>
+  <a href="#projects" data-nav="projects">Projects</a>
+  <a href="#education" data-nav="education">Education</a>
+  <a href="#contact" data-nav="contact">Contact</a>
+<button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark mode" title="Switch theme">
+  <svg class="i-sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg>
+  <svg class="i-moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M20.3 14.6A8.4 8.4 0 0 1 9.4 3.7a8.4 8.4 0 1 0 10.9 10.9z"/></svg>
+  <span class="theme-toggle-text">Dark</span>
+</button></nav>
 
-		<!-- Wrapper -->
-			<div id="wrapper">
+<div class="page" id="top">
+  <header class="top">
+    <span class="mark">Joydip Das</span>
+    <nav aria-label="Sections"><a href="#work">Highlights</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
+<button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark mode" title="Switch theme">
+  <svg class="i-sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg>
+  <svg class="i-moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M20.3 14.6A8.4 8.4 0 0 1 9.4 3.7a8.4 8.4 0 1 0 10.9 10.9z"/></svg>
+  <span class="theme-toggle-text">Dark</span>
+</button>  </header>
 
-				<!-- Main -->
-					<div id="main">
-						<div class="inner">
+  <main id="main">
+  <section class="hero" aria-labelledby="hello">
+    <img class="hero-photo" src="assets/img/profile-ring.webp" width="560" height="560" alt="Portrait of Joydip Das">
+    <div class="hero-text">
+      <h1 id="hello">Hi, I'm Joydip Das. I'm a software engineer finishing a CS Master's at UNB. <span class="dim">Previously at All Generation Tech and ReliSource.</span></h1>
+      <p class="lede">2 years building enterprise web applications and ETL/data workflows for US clients. I'm looking for Software Engineer and Data Engineer roles across Canada from Summer 2027.</p>
+      <div class="pills">
+        <span class="pill status"><span class="dot" aria-hidden="true"></span>Available full-time from Summer 2027</span>
+        <a class="pill solid" href="mailto:joydip007x@gmail.com"><svg class="icon " viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="2.8" y="4.8" width="18.4" height="14.4" rx="2.2"/><path d="m3.5 6.5 8.5 6.3 8.5-6.3"/></svg> Email me</a>
+        <a class="pill" href="https://www.linkedin.com/in/joydip007x/"><svg class="icon " viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg> LinkedIn</a>
+        <a class="pill" href="https://github.com/joydip007x"><svg class="icon " viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.27 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg> GitHub</a>
+      </div>
+    </div>
+  </section>
 
-							<!-- Header -->
-							<header id="header">
-								<a href="index.html" class="logo"><strong>Joydip Das</strong>&nbsp;&nbsp;Currently <strong>Computer Science - Master’s @UNB</strong></a>
-								<!-- Social Media Links -->
-								<p style="display: inline-block; margin-bottom:-25%; margin-top:0.5%; text-align: center;">
-									<!-- LinkedIN -->
-									<a href="https://www.linkedin.com/in/joydip007x/" target="_blank" style="text-decoration: none; margin: 10px; border-bottom: none;">
-										<img src="https://upload.wikimedia.org/wikipedia/commons/8/81/LinkedIn_icon.svg" 
-											 alt="LinkedIN" 
-											 style="width: 32px; height: auto; border-radius:0px;">
-									</a>
-									<!-- Github -->
-									<a href="https://www.github.com/joydip007x/" target="_blank" style="text-decoration: none; margin: 10px; border-bottom: none;">
-										<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/GitHub_Invertocat_Logo.svg/250px-GitHub_Invertocat_Logo.svg.png" 
-											 alt="Github" 
-											 style="width: 32px; height: auto; border-radius:0px;">
-									</a>
-									<!-- ORCID ID -->
-									<a href="https://orcid.org/0009-0009-6920-5796" target="_blank" style="text-decoration: none; margin: 10px; border-bottom: none;">
-										<img src="https://upload.wikimedia.org/wikipedia/commons/0/06/ORCID_iD.svg" 
-											 alt="ORCID ID" 
-											 style="width: 32px; height: auto; border-radius:0px;">
-									</a>
-							
-									<!-- Google Scholar -->
-									<a href="https://scholar.google.com/citations?user=ypa6U5cAAAAJ&hl=en" target="_blank" style="text-decoration: none; margin: 10px; border-bottom: none;">
-										<img src="https://upload.wikimedia.org/wikipedia/commons/c/c7/Google_Scholar_logo.svg" 
-											 alt="Google Scholar" 
-											 style="width: 32px; height: auto; border-radius: 0px;">
-									</a>
-							
-									<!-- ResearchGate -->
-									<a href="https://www.researchgate.net/profile/Joydip-Das-6" target="_blank" style="text-decoration: none; margin: 10px; border-bottom: none;">
-										<img src="https://upload.wikimedia.org/wikipedia/commons/5/5e/ResearchGate_icon_SVG.svg" 
-											 alt="ResearchGate" 
-											 style="width: 32px; height: auto; border-radius: 0px;">
-									</a>
-								</p>
-							</header>
+  <section class="bento" id="work" aria-label="Highlights">
+    <article class="card c-timeline">
+      <h2 class="chip">Education &amp; Experience</h2>
+      <ol class="tl">
+        <li class="on"><strong>Master of Computer Science</strong><span>University of New Brunswick</span><time>Sep 2025 – Aug 2027 (expected)</time></li>
+        <li class="on"><strong>Graduate Research Assistant</strong><span>University of New Brunswick</span><span>Big Data Systems and Analytics Lab</span><time>Sep 2025 – Present</time></li>
+        <li><strong>Software Engineer II</strong><span>All Generation Tech</span><time>Jul 2024 – Oct 2025</time></li>
+        <li><strong>Software Engineer I</strong><span>ReliSource</span><time>Aug 2023 – Mar 2024</time></li>
+        <li><strong>B.Sc. in Computer Science and Engineering</strong><span>SUST</span><time>2018 – 2023</time></li>
+      </ol>
+      <a class="more" href="#experience">Details <svg class="icon " viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </article>
 
-							<!-- Banner -->
-								<section id="banner">
-									<div class="content">
-										<header>
-											<h1>Hi, I’m Joydip Das<br />
-											</h1>
-                      <p><strong><span style="background-color:#FFFF00">Current </span> : Graduate Research Assistant, in <a href="https://bigdata.cs.unb.ca/" target="_blank" style="color:inherit; ">Big Data System and Analytics Lab</a>, from Fall 2025</strong></p>
-										</header>
+    <article class="card c-impact">
+      <h2 class="chip">In production · All Generation Tech</h2>
+      <h3>Full-stack apps, APIs and ETL for US clients</h3>
+      <p class="stack card-stack "><span class="glass-label">Stack · Tools · Skills</span><span class="stack-list">ETL, Data Analysis, OpenAI API, SendGrid, MongoDB (NoSQL), JavaScript, React</span></p>
+      <ul class="facts">
+        <li><b>8 months</b><span>Aerodei V2 in production after its Feb 2025 launch, with no critical regressions; sole engineer, end to end</span></li>
+        <li><b>&gt;90%</b><span>smaller Aerodei leaderboard payloads, with load times under 1 s</span></li>
+        <li><b>~90%</b><span>of incoming requests handled directly with stakeholders, across three Hamilton Lane production apps</span></li>
+      </ul>
+      <p>Also integrated the OpenAI API to turn Aerodei's aggregated workforce metrics into downloadable Excel analytics.</p>
+    </article>
 
-<p>I have completed my B.Sc (Engg) in <a href="https://www.sust.edu/department/cse">Computer Science and Engineering</a> from <a href="https://www.sust.edu/">Shahjalal University of Science and Technology (SUST) </a>
-, Sylhet, Bangladesh in 2023.
+    <article class="card c-npm">
+      <h2 class="chip">Open source</h2>
+      <h3>Prisma-Multischema</h3>
+      <p class="stack card-stack "><span class="glass-label">Stack · Tools · Skills</span><span class="stack-list">TypeScript, JavaScript, Node.js, Prisma ORM, Mocha</span></p>
+      <div class="chips">
+        <a href="https://www.npmjs.com/package/prisma-multischema"><svg class="icon npm" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="currentColor"><path d="M0 7.33v8h6.67v1.34H12v-1.34h12v-8H0zm6.67 6.67H5.33v-4H4v4H1.33V8.67h5.34V14zm4 0v1.33H8V8.67h5.33V14h-2.66zm12 0h-1.34v-4H20v4h-1.33v-4h-1.34v4h-2.66V8.67h8V14zm-12-4H12v2.67h-1.33V10z"/></svg> npm</a><a href="https://github.com/joydip007x/Prisma-MultiSchema"><svg class="icon " viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.27 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg> Repo</a><a href="https://medium.com/@joydip007x/how-to-use-multiple-schema-in-prisma-40cc6b6f8d9c"><svg class="icon " viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M6 2.8h8l4 4v14.4H6z"/><path d="M14 2.8v4h4M9 12h6M9 15.5h6"/></svg> Tutorial</a><a href="https://youtu.be/4GOuJLvGVko"><svg class="icon " viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg> Video</a>
+      </div>
+      <p>Open-source TypeScript CLI that splits a Prisma schema across multiple files, with cross-file relations, ESM and CommonJS support.</p>
+      <div class="npm-stage">
+        <div class="glass-stat dl" data-counter>
+          <svg class="ico-anim dl-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11m0 0-4.5-4.5M12 14l4.5-4.5" /><path d="M4 17v2.5h16V17" /></svg>
+          <p class="num"><span data-to="370" data-suffix="K+">370K+</span></p>
+          <p class="lbl">npm downloads</p>
+        </div>
+        <div class="glass-stat st" data-counter>
+          <svg class="ico-anim star-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3.2 2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 17l-5.4 2.9 1.1-6.1-4.5-4.2 6.1-.8z"/></svg>
+          <p class="num"><span data-to="90" data-suffix="+">90+</span></p>
+          <p class="lbl">GitHub stars</p>
+        </div>
+      </div>
+    </article>
 
-My primary research interests span across:  
-<div class="container">
-	
-	<div class="column" style="margin-left: -45%; width: 100%; ">
-		<ul class="cssGlow">
-			<li >Cryptography</li>
-			<li>Distributed Systems</li>
-			<li>Network Security</li>
-		</ul>
-	</div>
-	<div class="column" style="width: 100%;">
-		<ul  class="cssGlow">
-			<li>Security and Privacy</li>
-			<li>Cybersecurity</li>
-			<li>Big Data analysis</li>
-		</ul>	
-	</div>
+    <article class="card c-havoc">
+      <h2 class="chip">Built at UNB · Java</h2>
+      <a class="havoc-img" href="https://github.com/joydip007x/HAVOC-artifact" aria-label="HAVOC on GitHub">
+        <img class="only-light" src="assets/img/havoc-light.webp" width="1600" height="837" alt="HAVOC project card">
+        <img class="only-dark" src="assets/img/havoc-dark.webp" width="1600" height="837" alt="">
+      </a>
+      <h3>HAVOC: a high-throughput indexing engine in Java</h3>
+      <p class="stack card-stack "><span class="glass-label">Stack · Tools · Skills</span><span class="stack-list">Java 17, RocksDB, Concurrency (16 shards, work-stealing pool), Performance benchmarking, System Architecture</span></p>
+      <p>Keeps every version of a dataset, such as a payment ledger, and returns each query answer with a small proof that it is correct and complete.</p>
+      <ul class="facts">
+        <li><b>32K+/s</b><span>inserts, 2.5–3× faster than four published verifiable indexes</span></li>
+        <li><b>~4×</b><span>less storage on 1M–3M real-world transactions</span></li>
+        <li><b>350+/s</b><span>payments with every write synced to disk (TPC-C, 1M payments)</span></li>
+      </ul>
+      <div class="row-links"><a href="https://github.com/joydip007x/HAVOC-artifact"><svg class="icon " viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.27 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg> Code on GitHub</a></div>
+    </article>
+
+    <div class="bento-col col-b">
+    <article class="card c-lake">
+      <h2 class="chip">Data engineering · UNB lab</h2>
+      <h3>Geospatial data lakehouse on Spark + Iceberg</h3>
+      <p class="stack card-stack "><span class="glass-label">Stack · Tools · Skills</span><span class="stack-list">Python, PySpark, Apache Sedona, ETL, Data-quality gates</span></p>
+      <p>Apache Spark and Apache Iceberg (with Apache Sedona) for a multi-partner agricultural data project, LiDAR included.</p>
+      <ol class="pipe" aria-label="Pipeline stages">
+        <li>GeoPandas + PDAL</li><li>GeoParquet</li><li>Spark SQL</li><li>Apache Iceberg</li>
+      </ol>
+      <p class="fine">Data-quality gates at every stage; a ledger accounts for every delivered record.</p>
+    </article>
+
+    <article class="card c-map">
+      <h2 class="chip"><svg class="icon " viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 21.5s-7-6.1-7-11.6a7 7 0 1 1 14 0c0 5.5-7 11.6-7 11.6z"/><circle cx="12" cy="9.8" r="2.6"/></svg> Based in</h2>
+      <p class="title2">Open to relocation</p>
+      <svg class="map" viewBox="0 0 400 230" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Stylized map of Fredericton and the Saint John River">
+        <defs><pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" fill="none" class="grid"/></pattern></defs>
+        <rect width="400" height="230" fill="url(#grid)"/>
+        <path class="road" d="M-10 60 C 80 80, 140 30, 240 50 S 380 30, 420 20"/>
+        <path class="road" d="M60 -10 C 70 70, 120 140, 110 250"/>
+        <path class="road" d="M300 -10 C 280 80, 320 150, 290 250"/>
+        <path class="river" d="M-20 135 C 60 105, 120 160, 200 125 S 330 90, 420 110"/>
+        <circle class="pin-halo" cx="214" cy="114" r="16"/><circle class="pin" cx="214" cy="114" r="6"/>
+        <text x="214" y="178" class="map-label" text-anchor="middle">Fredericton, NB</text>
+      </svg>
+    </article>
+    </div>
+
+    <div class="bento-col col-c">
+    <article class="card c-paper">
+      <h2 class="chip">Publication</h2>
+      <h3><a href="https://doi.org/10.1016/j.comnet.2025.111274">A Survey of Attacks on Blockchain Systems Using a Layer-based Approach</a></h3>
+      <p>First author · Computer Networks (Elsevier), Vol. 265, Article 111274, 2025 · Q1 (SJR, Computer Networks and Communications)</p>
+      <p class="cites" data-cites><b data-cites-n>Cited by 10</b> <span data-cites-src>(Google Scholar, Dec 2026)</span></p>
+      <div class="row-links"><a href="https://doi.org/10.1016/j.comnet.2025.111274"><svg class="icon " viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M6 2.8h8l4 4v14.4H6z"/><path d="M14 2.8v4h4M9 12h6M9 15.5h6"/></svg> DOI</a><a href="https://scholar.google.com/citations?user=ypa6U5cAAAAJ&amp;hl=en"><svg class="icon " viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M2.5 9 12 3.5 21.5 9 12 14.5z"/><path d="M6.5 11.3v4.4c1.4 1.6 3.4 2.6 5.5 2.6s4.1-1 5.5-2.6v-4.4"/></svg> Scholar</a><a href="https://orcid.org/0009-0009-6920-5796"><svg class="icon " viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 0a12 12 0 1 0 0 24 12 12 0 0 0 0-24zM7.37 17.47H5.92V7.4h1.45v10.07zM6.65 6.33a.95.95 0 1 1 0-1.9.95.95 0 0 1 0 1.9zm3.25 1.07h3.92c3.73 0 5.37 2.67 5.37 5.04 0 2.58-2.03 5.04-5.35 5.04H9.9V7.4zm1.45 8.77h2.3c3.28 0 4.04-2.49 4.04-3.73 0-2.02-1.29-3.73-4.11-3.73h-2.23v7.46z"/></svg> ORCID</a></div>
+    </article>
+
+    <article class="card c-cp">
+      <h2 class="chip light">Competitive programming</h2>
+      <div class="cp-num" data-counter><p class="num"><span data-to="850" data-suffix="+">850+</span></p><p class="lbl">problems solved</p></div>
+      <div class="cp-num" data-counter><p class="num"><span data-to="130" data-suffix="+">130+</span></p><p class="lbl">contests</p></div>
+      <div class="row-links"><a href="https://codolio.com/profile/joydip007x">Codolio <svg class="icon " viewBox="0 0 24 24" width="13" height="13" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a><a href="https://github.com/joydip007x/CompetitiveCodeArchive">Solutions <svg class="icon " viewBox="0 0 24 24" width="13" height="13" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></div>
+    </article>
+    </div>
+
+    <article class="card c-skills">
+      <h2 class="chip">Toolbox</h2>
+      <div class="sk"><span>Languages</span><p>Python · Java · JavaScript · TypeScript · SQL · C++</p></div>
+      <div class="sk"><span>Data</span><p>Apache Spark (PySpark, Spark SQL) · Apache Iceberg · Apache Sedona · GeoPandas · Pandas · PDAL · ETL and data pipelines</p></div>
+      <div class="sk"><span>Backend and web</span><p>Node.js · NestJS · Express · REST APIs · React · AngularJS · HTML5 and CSS</p></div>
+      <div class="sk"><span>Storage</span><p>RocksDB · MongoDB · MySQL · Prisma ORM</p></div>
+      <div class="sk"><span>Integrations and tools</span><p>OpenAI API · SendGrid · Git · Linux · Bash · LaTeX</p></div>
+    </article>
+
+    <article class="card c-quotes" aria-labelledby="q-title">
+      <div class="q-head"><h2 class="chip" id="q-title">Recommendations</h2><a class="verify" href="https://www.linkedin.com/in/joydip007x/details/recommendations/">Verify on LinkedIn <svg class="icon " viewBox="0 0 24 24" width="13" height="13" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></div>
+      <div class="q-lane" data-lane>
+        <ul class="q-track">
+          <li class="q-card">
+            <p class="hook">…&nbsp;outstanding technical leadership</p>
+            <blockquote>“Joydip conducted in-depth architecture and implementation reviews, providing critical feedback on ARC42 documentation, architectural style selection, and non-functional requirements.”</blockquote>
+            <p class="who"><img class="face" src="assets/img/rec-julian.webp" width="44" height="44" alt="" loading="lazy"><span><strong>Julian L. Cardenas-Barrera</strong>NB Power Industrial Research Chair on Smart Grid Technologies, UNB</span></p>
+          </li>
+          <li class="q-card">
+            <p class="hook">…&nbsp;invaluable to our delivery success</p>
+            <blockquote>“On multiple critical projects, he stepped in during high pressure situations, resolved complex challenges, and delivered successful outcomes while maintaining team alignment.”</blockquote>
+            <p class="who"><img class="face" src="assets/img/rec-anas.webp" width="44" height="44" alt="" loading="lazy"><span><strong>Minhazul Anas</strong>Co-Founder | Delivery &amp; Ops @ All Gen Tech</span></p>
+          </li>
+          <li class="q-card">
+            <p class="hook">…&nbsp;made collaboration effortless</p>
+            <blockquote>“I would be thrilled to work with him again and highly recommend him to any team looking for a skilled and reliable engineer!”</blockquote>
+            <p class="who"><img class="face" src="assets/img/rec-esha.webp" width="44" height="44" alt="" loading="lazy"><span><strong>Esha Narola</strong>Senior Technical Project Manager, Alpha FMC</span></p>
+          </li>
+          <li class="q-card">
+            <p class="hook">…&nbsp;elevates the quality of the product and the team around him</p>
+            <blockquote>“Whether it&#39;s troubleshooting tricky edge cases or delivering new features on a tight timeline, he approaches work with ownership and calm focus.”</blockquote>
+            <p class="who"><img class="face" src="assets/img/rec-aaron.webp" width="44" height="44" alt="" loading="lazy"><span><strong>Aaron Halder</strong>Engineering Manager</span></p>
+          </li>
+          <li class="q-card" aria-hidden="true">
+            <p class="hook">…&nbsp;outstanding technical leadership</p>
+            <blockquote>“Joydip conducted in-depth architecture and implementation reviews, providing critical feedback on ARC42 documentation, architectural style selection, and non-functional requirements.”</blockquote>
+            <p class="who"><img class="face" src="assets/img/rec-julian.webp" width="44" height="44" alt="" loading="lazy"><span><strong>Julian L. Cardenas-Barrera</strong>NB Power Industrial Research Chair on Smart Grid Technologies, UNB</span></p>
+          </li>
+          <li class="q-card" aria-hidden="true">
+            <p class="hook">…&nbsp;invaluable to our delivery success</p>
+            <blockquote>“On multiple critical projects, he stepped in during high pressure situations, resolved complex challenges, and delivered successful outcomes while maintaining team alignment.”</blockquote>
+            <p class="who"><img class="face" src="assets/img/rec-anas.webp" width="44" height="44" alt="" loading="lazy"><span><strong>Minhazul Anas</strong>Co-Founder | Delivery &amp; Ops @ All Gen Tech</span></p>
+          </li>
+          <li class="q-card" aria-hidden="true">
+            <p class="hook">…&nbsp;made collaboration effortless</p>
+            <blockquote>“I would be thrilled to work with him again and highly recommend him to any team looking for a skilled and reliable engineer!”</blockquote>
+            <p class="who"><img class="face" src="assets/img/rec-esha.webp" width="44" height="44" alt="" loading="lazy"><span><strong>Esha Narola</strong>Senior Technical Project Manager, Alpha FMC</span></p>
+          </li>
+          <li class="q-card" aria-hidden="true">
+            <p class="hook">…&nbsp;elevates the quality of the product and the team around him</p>
+            <blockquote>“Whether it&#39;s troubleshooting tricky edge cases or delivering new features on a tight timeline, he approaches work with ownership and calm focus.”</blockquote>
+            <p class="who"><img class="face" src="assets/img/rec-aaron.webp" width="44" height="44" alt="" loading="lazy"><span><strong>Aaron Halder</strong>Engineering Manager</span></p>
+          </li>
+        </ul>
+      </div>
+    </article>
+  </section>
+
+  <section class="detail" aria-labelledby="experience">
+    <header class="sec-head"><h2 id="experience">Experience</h2><span class="wave" aria-hidden="true"></span></header>
+    <article class="job">
+      <header class="job-head"><svg class="badge" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15.2" class="badge-bg"/><path d="M13.2 10.4 L20.2 16 L13.2 21.6" fill="none" stroke="url(#chev)" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Graduate Research Assistant<span class="org">University of New Brunswick</span></h3></header>
+      <p class="meta">Sep 2025 – Present · Fredericton, New Brunswick · On-site</p>
+      <p class="stack"><span class="glass-label">Stack · Tools · Skills</span><span class="stack-list">Java, RocksDB, Python, PySpark, Spark SQL, Apache Iceberg, Apache Sedona, GeoPandas, PDAL, GeoParquet, ETL, System Architecture</span></p>
+      <p class="meta unit">Big Data Systems and Analytics Lab, supervised by Prof. Suprio Ray</p>
+      <ul><li>Designing and building HAVOC, a verifiable indexing engine (Java, RocksDB) for append-only, versioned data: one index for point, range, historical and multi-attribute queries, one ~0.5 KB proof per answer, and 2.5–3× faster ingest with about 4× less storage than four published verifiable indexes on 1M–3M transactions.</li><li>Building a geospatial lakehouse on Apache Spark and Apache Iceberg (with Apache Sedona) for a multi-partner agricultural data project: a staged Python ingestion pipeline (GeoPandas, PDAL) validates and reprojects partner deliveries, including LiDAR point clouds, and writes GeoParquet tables that Spark SQL loads into Iceberg, with data-quality gates at every stage and a ledger that accounts for every delivered record.</li></ul>
+<p class="row-links small"><a href="https://bigdata.cs.unb.ca/">Lab <svg class="icon " viewBox="0 0 24 24" width="13" height="13" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></p>    </article>
+    <article class="job">
+      <header class="job-head"><svg class="badge" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15.2" class="badge-bg"/><path d="M13.2 10.4 L20.2 16 L13.2 21.6" fill="none" stroke="url(#chev)" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Software Engineer II<span class="org">All Generation Tech</span></h3></header>
+      <p class="meta">Jul 2024 – Oct 2025 · New York · Remote</p>
+      <p class="stack"><span class="glass-label">Stack · Tools · Skills</span><span class="stack-list">JavaScript, React, REST APIs, OpenAI API, SendGrid, MongoDB (NoSQL), ETL, Data Analysis, Software Architecture</span></p>
+      <p class="meta unit">Enterprise and SaaS clients: Aerodei, Hamilton Lane, Spacial Health</p>
+      <ul><li>Owned Aerodei V2 end-to-end as sole engineer (JavaScript, React, REST APIs) through its Feb 2025 launch—running 8 months in production with no critical regressions—delivering KPI aggregation, automated PDF reporting, and event-driven SendGrid workflows.</li><li>Integrated the OpenAI API to feed aggregated workforce metrics into structured prompts, automating downloadable Excel analytics breakdowns.</li><li>Resolved leaderboard performance bottlenecks using scheduled server-side precomputation and server-side pagination across list views, cutting payloads by &gt;90% and load times to under 1s.</li><li>Took over three production apps for Hamilton Lane (Nasdaq-listed) post-restructuring, handling ~90% of incoming requests directly with client stakeholders, and built JSON/CSV ETL normalization and MongoDB (NoSQL) exports.</li></ul>
+<p class="row-links small"><a href="https://www.aerodei.com/">Aerodei (now HIC) <svg class="icon " viewBox="0 0 24 24" width="13" height="13" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a><a href="https://www.hamiltonlane.com/">Hamilton Lane <svg class="icon " viewBox="0 0 24 24" width="13" height="13" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a><a href="https://www.spacialhealth.com/">Spacial Health <svg class="icon " viewBox="0 0 24 24" width="13" height="13" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></p>    </article>
+    <article class="job">
+      <header class="job-head"><svg class="badge" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15.2" class="badge-bg"/><path d="M13.2 10.4 L20.2 16 L13.2 21.6" fill="none" stroke="url(#chev)" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Software Engineer I<span class="org">ReliSource</span></h3></header>
+      <p class="meta">Aug 2023 – Mar 2024 · Boston, Massachusetts · Remote</p>
+      <p class="stack"><span class="glass-label">Stack · Tools · Skills</span><span class="stack-list">AngularJS, JavaScript, HTML5, CSS3, SQL, CSV/JSON data migration, Software Testing</span></p>
+      <p class="meta unit">Client: North Mill Equipment Finance (NMEF), a US commercial equipment lender</p>
+      <ul><li>Migrated legacy web pages into responsive frontend interfaces (AngularJS, JavaScript, HTML5, CSS3) alongside distributed offshore teams.</li><li>Built data transformation scripts to clean, map, and validate CSV and JSON loan datasets against target schemas before production client cut-overs.</li><li>Partnered with product managers and end users to define acceptance criteria and wrote test plans, test cases, and QA validation checks to expand test coverage and catch defects before release.</li></ul>
+<p class="row-links small"><a href="https://nmef.com/">NMEF <svg class="icon " viewBox="0 0 24 24" width="13" height="13" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg></a></p>    </article>
+  </section>
+
+  <section class="detail" aria-labelledby="projects">
+    <header class="sec-head"><h2 id="projects">Projects</h2><span class="wave" aria-hidden="true"></span></header>
+    <article class="job">
+      <header class="job-head"><svg class="badge" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15.2" class="badge-bg"/><path d="M13.2 10.4 L20.2 16 L13.2 21.6" fill="none" stroke="url(#chev)" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>HAVOC<span class="org">Verifiable, Storage-Efficient Indexing Engine for Versioned Data</span></h3></header>
+      <p class="meta">Sep 2025 – Present · Thesis, University of New Brunswick</p>
+      <p class="stack"><span class="glass-label">Stack · Tools · Skills</span><span class="stack-list">Java 17, RocksDB, KZG commitments, Reed–Solomon coding, Python tooling, System Architecture</span></p>
+      <p class="code-links"><a href="https://github.com/joydip007x/HAVOC-artifact"><svg class="icon " viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.27 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg> Code on GitHub</a></p>
+      <p>Verifiable indexing engine (Java 17, RocksDB) for append-only, versioned data such as payment ledgers and transaction histories: every query answer comes with a cryptographic proof that it is correct and complete.</p>
+      <ul><li>One index for every query type: point, range, historical and multi-attribute queries share one structure, and each answer carries a single ~0.5 KB proof, however large the answer.</li><li>Fast and lean at scale: on 1M–3M real-world transactions, 2.5–3× faster ingest (32K+ inserts/s) and about 4× less storage than four published verifiable indexes; sustains 350+ payments/s on a 1M-payment TPC-C workload with every write synced to disk.</li><li>Engineered for throughput: 16 independent shards on a work-stealing pool over RocksDB (atomic batches, write-ahead log), with KZG cryptographic commitments and Reed–Solomon-coded storage.</li></ul>
+    </article>
+    <article class="job">
+      <header class="job-head"><svg class="badge" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15.2" class="badge-bg"/><path d="M13.2 10.4 L20.2 16 L13.2 21.6" fill="none" stroke="url(#chev)" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Prisma-Multischema<span class="org">Open-source CLI and npm package</span></h3></header>
+      <p class="meta">May 2023 – Present</p>
+      <p class="stack"><span class="glass-label">Stack · Tools · Skills</span><span class="stack-list">TypeScript, Node.js, Prisma ORM, Mocha, ESM + CommonJS, Open-Source Software</span></p>
+      <p class="code-links"><a href="https://www.npmjs.com/package/prisma-multischema"><svg class="icon npm" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" fill="currentColor"><path d="M0 7.33v8h6.67v1.34H12v-1.34h12v-8H0zm6.67 6.67H5.33v-4H4v4H1.33V8.67h5.34V14zm4 0v1.33H8V8.67h5.33V14h-2.66zm12 0h-1.34v-4H20v4h-1.33v-4h-1.34v4h-2.66V8.67h8V14zm-12-4H12v2.67h-1.33V10z"/></svg> npm package</a><a href="https://github.com/joydip007x/Prisma-MultiSchema"><svg class="icon " viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.27 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg> Source on GitHub</a><a href="https://medium.com/@joydip007x/how-to-use-multiple-schema-in-prisma-40cc6b6f8d9c"><svg class="icon " viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M6 2.8h8l4 4v14.4H6z"/><path d="M14 2.8v4h4M9 12h6M9 15.5h6"/></svg> Tutorial</a><a href="https://youtu.be/4GOuJLvGVko"><svg class="icon " viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="currentColor"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg> Video</a></p>
+      <p>Open-source TypeScript CLI that splits a Prisma schema across multiple files, with cross-file relations, ESM and CommonJS support.</p>
+      <ul><li>Unifies nested sub-schemas across directories with cross-file relations, //#exclude filtering, automated prisma generate/format execution, and Mocha test coverage.</li><li>370K+ npm downloads and 90+ GitHub stars.</li></ul>
+    </article>
+    <article class="job">
+      <header class="job-head"><svg class="badge" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15.2" class="badge-bg"/><path d="M13.2 10.4 L20.2 16 L13.2 21.6" fill="none" stroke="url(#chev)" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Geospatial lakehouse<span class="org">Multi-partner agricultural data project, UNB lab</span></h3></header>
+      <p class="meta">Sep 2025 – Present · Big Data Systems and Analytics Lab</p>
+      <p class="stack"><span class="glass-label">Stack · Tools · Skills</span><span class="stack-list">Python, GeoPandas, PDAL, GeoParquet, Spark SQL, Apache Iceberg, Apache Sedona, ETL, Data-quality gates</span></p>
+      <p>A lakehouse on Apache Spark and Apache Iceberg (with Apache Sedona): partner deliveries, including LiDAR point clouds, flow through a staged Python ingestion pipeline into GeoParquet and then into Iceberg tables.</p>
+      <ul><li><strong>Ingest:</strong> Staged Python ingestion (GeoPandas, PDAL) validates and reprojects each partner delivery.</li><li><strong>Store:</strong> Every stage writes GeoParquet tables.</li><li><strong>Load:</strong> Spark SQL loads them into Apache Iceberg, with Apache Sedona for geospatial queries.</li><li><strong>Account:</strong> Data-quality gates at every stage, and a ledger that accounts for every delivered record.</li></ul>
+    </article>
+    <details class="earlier">
+      <summary><svg class="badge" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15.2" class="badge-bg"/><path d="M13.2 10.4 L20.2 16 L13.2 21.6" fill="none" stroke="url(#chev)" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Earlier projects (2021–2023)</span></summary>
+      <ul class="plain older">
+        <li><a class="pname" href="https://github.com/joydip007x/Sentiment-Analysis-fastapi">Sentiment analysis API</a> <span class="meta">(2023; Python, FastAPI, Pydantic, Transformers)</span>: REST endpoint that validates text input with Pydantic and returns a sentiment label and score from a pretrained RoBERTa model.</li>
+        <li><a class="pname" href="https://github.com/joydip007x/NestJS-Backend-REST-API">NestJS bookmarking API</a> <span class="meta">(2023; NestJS, Prisma, MongoDB)</span>: Backend for a bookmarking app with REST APIs.</li>
+        <li><a class="pname" href="https://github.com/joydip007x/SimPlot">SimPlot</a> <span class="meta">(2022–2023; React, Chart.js, Canvas API)</span>: Visualizes SimBlock network simulations: block flow, block tree, minter frequency and routing tables, with adjustable speed and timestamps.</li>
+        <li><a class="pname" href="https://github.com/joydip007x/466-ECommerce">Infinity Commerce</a> <span class="meta">(2021; MongoDB, Express, React, Node.js, Stripe)</span>: E-commerce system on six servers: store, admin, supplier and bank portals with card payments and staged order tracking.</li>
+        <li><a class="pname" href="https://github.com/ashraf-tasin/SWE-Lab-Project-GLEAM">Gleam</a> <span class="meta">(2021–2022; MongoDB, Express, React, Node.js)</span>: Blogging and Q&amp;A platform with threaded comments and voting (team project).</li>
+        <li><span class="pname">Certified</span> <span class="meta">(2021; Go, Hyperledger Fabric)</span>: Certificate verification on a permissioned ledger (team project).</li>
+        <li><a class="pname" href="https://github.com/joydip007x/CompetitiveCodeArchive">Competitive programming archive</a> <span class="meta">(2018–2023; C++)</span>: Solutions from Codeforces, LeetCode and other judges.</li>
+      </ul>
+    </details>
+  </section>
+
+  <section class="detail" aria-labelledby="education">
+    <header class="sec-head"><h2 id="education">Education</h2><span class="wave" aria-hidden="true"></span></header>
+    <article class="job">
+      <header class="job-head"><svg class="badge" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15.2" class="badge-bg"/><path d="M13.2 10.4 L20.2 16 L13.2 21.6" fill="none" stroke="url(#chev)" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Master of Computer Science (thesis-based)<span class="org">University of New Brunswick</span></h3></header>
+      <p class="meta">Sep 2025 – Aug 2027 (expected) · Fredericton, Canada</p>
+      <ul><li>Coursework: Big Data Systems · Machine Learning and Data Mining · Data Management for Digital Twins · Natural Language Processing · Software Architecture</li><li>Architecture reviewer in CS 6075 Software Architecture: reviewed three undergraduate teams&#39; ARC42 documents, architectural styles, quality attributes, design patterns and code quality.</li><li>Masters International Differential Scholarship (2025–26 and 2026–27); Graduate Research Assistantship.</li></ul>
+    </article>
+    <article class="job">
+      <header class="job-head"><svg class="badge" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15.2" class="badge-bg"/><path d="M13.2 10.4 L20.2 16 L13.2 21.6" fill="none" stroke="url(#chev)" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>B.Sc. in Computer Science and Engineering<span class="org">Shahjalal University of Science and Technology (SUST)</span></h3></header>
+      <p class="meta">2018 – 2023 · Sylhet, Bangladesh</p>
+      <ul><li>First-authored a peer-reviewed survey in Computer Networks (Elsevier, 2025) originating from undergraduate research at SUST.</li><li>5th place, Intra-SUST Programming Contest (2021).</li></ul>
+    </article>
+    <div class="sub-block">
+      <h3 class="sub-title">Certifications</h3>
+      <ul class="plain"><li><a href="https://www.credly.com/badges/610663b2-339b-4e98-8e8a-f87dddf66933/linked_in_profile">AWS Academy Graduate – AWS Academy Cloud Foundations</a> <span class="meta">Amazon Web Services (training badge), Jun 2023</span></li><li><a href="https://www.coursera.org/account/accomplishments/verify/GLC7HD9SP4BE">The Unix Workbench</a> <span class="meta">Coursera · Johns Hopkins University, May 2023</span></li><li><a href="https://www.hackerrank.com/certificates/461dfdd32ce3">Problem Solving</a> <span class="meta">HackerRank skill certificate</span></li><li><a href="https://www.hackerrank.com/certificates/9555b4f78e4d">SQL</a> <span class="meta">HackerRank skill certificate</span></li><li><a href="https://www.hackerrank.com/certificates/70294e113405">Python</a> <span class="meta">HackerRank skill certificate</span></li></ul>
+    </div>
+    <div class="sub-block">
+      <h3 class="sub-title">Languages</h3>
+      <ul class="plain"><li><strong>English</strong> <span class="meta">IELTS 8.0 (Listening 8.5 · Reading 8.5 · Speaking 7.0 · Writing 7.0)</span></li></ul>
+    </div>
+  </section>
+  </main>
+
+  <footer class="foot" id="contact">
+    <h2>Hiring for Summer 2027? Let's talk.</h2>
+    <p>Full-time Software Engineer and Data Engineer roles across Canada, including teams building data platforms and AI products.</p>
+    <div class="pills">
+      <a class="pill solid" href="mailto:joydip007x@gmail.com"><svg class="icon " viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="2.8" y="4.8" width="18.4" height="14.4" rx="2.2"/><path d="m3.5 6.5 8.5 6.3 8.5-6.3"/></svg> joydip007x@gmail.com</a>
+      <a class="pill" href="https://www.linkedin.com/in/joydip007x/"><svg class="icon " viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg> LinkedIn</a>
+      <a class="pill" href="https://github.com/joydip007x"><svg class="icon " viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.7 5.39-5.27 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg> GitHub</a>
+      <a class="pill" href="https://scholar.google.com/citations?user=ypa6U5cAAAAJ&amp;hl=en"><svg class="icon " viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M2.5 9 12 3.5 21.5 9 12 14.5z"/><path d="M6.5 11.3v4.4c1.4 1.6 3.4 2.6 5.5 2.6s4.1-1 5.5-2.6v-4.4"/></svg> Scholar</a>
+    </div>
+    <p class="fine">© 2026 Joydip Das · Fredericton, NB</p>
+  </footer>
 </div>
-<br>
-  I am also enthusiastic about exploring <span style="background-color:#FFFF00">interdisciplinary research opportunities </span>
-	that align with a broader vision and allow me to contribute beyond the bounds of my primary research domain.</li>
-</p>
-
-<!-- visible portion ends here; remaining paragraphs hidden until user clicks -->
-<div>
-	<button id="moreToggleBtn" class="more-btn" aria-expanded="false" title="Show more">
-		<i class="fa fa-chevron-down" aria-hidden="true"></i>
-	</button>
-</div>
-
-<div id="moreContent" aria-hidden="true">
-	<p>I completed my Undergrad researches under the supervision of
-	<a href="https://msferdous.info/">Dr. Md Sadek Ferdous </a>( current advisee & author of National Blockchain Strategy Bangladesh)
-	in my time at SUST where I was working under his supervision and completed two academic research projects. One of them is going to be published soon <a href="publications.html">( see Publications)</a>.
-	Affliated as a researcher with <strong>SUBSEL</strong> (Shahjalal University Blockchain and SEcurity Laboratory), first-ever blockchain-focused security research laboratory, in Bangladesh at SUST.
-	I also spent a year as a Software engineer, during which I
-	have worked in <a href="industry.html">ReliSource Technologies Ltd.</a> , a renouned USA based company for providing one stop solutions, as a Full Stack developer.
-	Recently, from July 2024- October 2025, I  worked with <a href="industry.html">All Generation Tech</a> as a Software Engineer II.</p>
-
-	<p>Out of hobby, I do competitive programming , you can check the Coding archive on   : <a href="skills.html#coding-archive">Skills: CP Archive</a> page.
-	Also towards Open source developements, I published an npm package that resolves on Prisma ORM single schema issues, you can find the package here <a href="https://www.npmjs.com/package/prisma-multischema">Prisma: MultiSchema </a>. 
-	</p>
-	<p>
-	I aim to leverage my academic and professional experiences to address challenges and create practical solutions in CS research domains.
-	</p>
-</div>
-										<!-- <ul class="actions">
-											<li><a href="#" class="button big">Learn More</a></li>
-										</ul> -->
-									</div>
-									<span class="image object" style="align-self: flex-start;">
-										<img src="images/a.png"
-                                             style="border: 1px solid yellow; border-radius: 20px; display:block; width:auto; height:auto; max-width:100%;"
-                                             alt="" />
-									</span>
-								</section>
-
-						</div>
-					</div>
-
-				<!-- Sidebar -->
-					<div id="sidebar">
-						<div class="inner">
-
-							<!-- Menu -->
-								<nav id="menu">
-									<header class="major">
-										<h2>Menu</h2>
-									</header>
-									<ul>
-										<li><a href="index.html">Homepage</a></li>
-										<li><a href="publications.html">Publications</a></li>		
-										<li><a href="academics.html">Academics</a></li>	
-										<li><a href="skills.html">Skills and Contribution</a></li>							
-										<li><a href="projects.html">Projects</a></li>										
-										<li><a href="industry.html">Professional Experience</a></li>						
-										<li><a href="pdfs/cv.pdf"><small style="font-size:0.89em; line-height:1; color:inherit;">CV - (last update Oct'25, See LinkedIN for Updates)</small></a></li>
-									</ul>
-								</nav>
-
-							<!-- Section -->
-								<section>
-									<header class="major">
-										<h2>Never Tired,Never Give up❤️‍🔥</h2>
-									</header>
-									<p>Feel free to email me or a chat!</p>
-									<ul class="contact">
-										<li class="icon" ><i class="fa-brands fa-github buttonGlows"></i>
-											<a href="https://github.com/joydip007x/" style="text-decoration: none; border-bottom: none;"> &nbsp;&nbsp;Joydip007x</a></li>
-										<li class="icon" ><i class="fa-solid fa-envelope buttonGlows"></i>
-											<a href="mailto:Joydip007x@gmail.com" style="text-decoration: none; border-bottom: none;" >&nbsp;&nbsp;Joydip007x@gmail.com</a></li>
-										<li class="icon" ><i class="fab fa-linkedin-in buttonGlows"></i>
-											<a href="https://www.linkedin.com/in/joydip007x/" style="text-decoration: none; border-bottom: none;"> &nbsp;&nbsp;Joydip007x</a></li>
-									</ul>
-								</section>
-
-							<!-- Footer -->
-								<footer id="footer">
-									<p class="copyright">&copy; Joydip Das. Design: <a href="https://html5up.net">HTML5 UP</a>.</p>
-								</footer>
-
-						</div>
-					</div>
-
-			</div>
-
-		<!-- Scripts -->
-			<script src="assets/js/jquery.min.js"></script>
-			<script src="assets/js/browser.min.js"></script>
-			<script src="assets/js/breakpoints.min.js"></script>
-			<script src="assets/js/util.js"></script>
-			<script src="assets/js/main.js"></script>
-
-	</body>
-</html>
-</html>
+<script>
+(function () {
+  var root = document.documentElement;
+  function sync() {
+    var dark = root.getAttribute("data-theme") === "dark";
+    document.querySelectorAll("[data-theme-toggle]").forEach(function (b) {
+      b.setAttribute("aria-pressed", dark ? "true" : "false");
+      b.setAttribute("aria-label", dark ? "Switch to light mode" : "Switch to dark mode");
+      var t = b.querySelector(".theme-toggle-text"); if (t) t.textContent = dark ? "Light" : "Dark";
+    });
+  }
+  document.addEventListener("click", function (e) {
+    var b = e.target.closest && e.target.closest("[data-theme-toggle]");
+    if (!b) return;
+    var next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+    root.classList.add("theme-switching");
+    root.setAttribute("data-theme", next);
+    try { localStorage.setItem("theme", next); } catch (err) {}
+    sync();
+    document.dispatchEvent(new CustomEvent("themechange", { detail: next }));
+    setTimeout(function () { root.classList.remove("theme-switching"); }, 400);
+  });
+  sync();
+})();
+</script><script>window.JD_DOI = "10.1016/j.comnet.2025.111274";</script>
+<script src="assets/js/site.js" defer></script>
+</body>
 </html>
